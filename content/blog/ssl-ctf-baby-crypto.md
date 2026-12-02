@@ -41,3 +41,9 @@ print(PKCS1_OAEP.new(key, hashAlgo=SHA256).decrypt(ct).decode())
 ```
 SSL_CTF{kn0wnf4ct0r5}
 ```
+
+## Files
+
+- [flag.enc](/ctf/ssl-ctf/baby-crypto/flag.enc)
+- [private.pem](/ctf/ssl-ctf/baby-crypto/private.pem)
+- [public.pem](/ctf/ssl-ctf/baby-crypto/public.pem)

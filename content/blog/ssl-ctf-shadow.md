@@ -37,3 +37,8 @@ print(bytes(a^b for a,b in zip(ct, stream)))   # -> SSL_CTF{...}
 ## Where it stalled
 
 Plain Prange is probabilistic and was sharing CPU with other jobs, so it hadn't hit a weight-15 solution before the window closed. The fix is a smarter/faster ISD (Stern's algorithm) or a C rewrite — no conceptual blocker. Flag not recovered.
+
+## Files
+
+- [instance.txt](/ctf/ssl-ctf/shadow/instance.txt)
+- [solve.py](/ctf/ssl-ctf/shadow/solve.py)

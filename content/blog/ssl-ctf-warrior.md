@@ -37,3 +37,9 @@ The 96-byte decrypt model was also calibrated exactly against a live `(seed, out
 ## Where it stalled
 
 Under `qemu-e2k` the derivation is self-consistent (`internal dr0 = 0x22c1720dd688b8c1`, `targetA = 9ea6…`) and the key `22c1720dd688b8c1` passes the first `memcmp` — but decrypting the blob with that seed fails the `SHA256(out[0:8]) == targetB` check. The embedded blob was produced with a seed the emulator's run doesn't reproduce (the real "launch" environment), consistent with the challenge's taunt. **Flag not recovered; proven to start with `SSL_CTF{`.**
+
+## Files
+
+- [bitrev.bin](/ctf/ssl-ctf/warrior/bitrev.bin)
+- [test_host](/ctf/ssl-ctf/warrior/test_host)
+- [unknown_system](/ctf/ssl-ctf/warrior/unknown_system)

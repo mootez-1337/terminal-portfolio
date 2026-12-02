@@ -30,3 +30,7 @@ Repeated restore-to-own-checkpoint mints unlimited jobs at **one reused counter*
 ## Where it stalled
 
 The only bridge to job 1's counter/key is the restore/epoch/rotation semantics in `app.py` (does restore swap `key_epoch`? does re-rotation re-derive the same key at a low counter?). That source can't be pulled from the platform — a structural blocker, not missing effort. Flag not recovered.
+
+## Files
+
+- [KISS-Last_Chance.mp3](/ctf/ssl-ctf/last_chance/KISS-Last_Chance.mp3)

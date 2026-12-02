@@ -53,3 +53,8 @@ The recovered PNG's `Comment` field is the flag.
 ```
 SSL_CTF{str34mr34ss3mbly}
 ```
+
+## Files
+
+- [9_capture.png](/ctf/ssl-ctf/baby-forensics/9_capture.png)
+- [capture.pcap](/ctf/ssl-ctf/baby-forensics/capture.pcap)

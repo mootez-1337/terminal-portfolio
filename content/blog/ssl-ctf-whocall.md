@@ -34,3 +34,10 @@ import hashlib, csv
 ## Where it stalled
 
 Segmentation is solid and `1590#` decodes cleanly, but reading *all* ~150 tones per file across the two reels' pitch drift wasn't finalized, so the four calls weren't reliably recovered. No conceptual blocker. Flag not recovered.
+
+## Files
+
+- [README.md](/ctf/ssl-ctf/whocall/README.md)
+- [directory.csv](/ctf/ssl-ctf/whocall/directory.csv)
+- [transfer_A.wav](/ctf/ssl-ctf/whocall/transfer_A.wav)
+- [transfer_B.wav](/ctf/ssl-ctf/whocall/transfer_B.wav)

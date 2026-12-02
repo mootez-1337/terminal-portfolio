@@ -54,3 +54,8 @@ print(msg[:msg.index(b'}')+1].decode())
 ```
 SSL_CTF{tw0_b4ckups_1_p0ly_gcd_0_s3cr3ts_l3ft}
 ```
+
+## Files
+
+- [chal.json](/ctf/ssl-ctf/pdnsw_crypto/chal.json)
+- [solve.py](/ctf/ssl-ctf/pdnsw_crypto/solve.py)

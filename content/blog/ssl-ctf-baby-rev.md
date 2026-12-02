@@ -53,3 +53,8 @@ Running the binary with the recovered string prints `access granted`.
 ```
 SSL_CTF{p3rmut3dx0r}
 ```
+
+## Files
+
+- [baby-rev](/ctf/ssl-ctf/baby-rev/baby-rev)
+- [flag.txt](/ctf/ssl-ctf/baby-rev/flag.txt)

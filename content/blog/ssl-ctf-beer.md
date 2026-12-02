@@ -32,3 +32,9 @@ Driver: `exp_remote.py` (+ `lib.py`), deterministic across local runs (`~15–20
 ## Where it stalled
 
 Ports `15941` / `11827` refused connections the whole session — the per-team container was never up. **Not a technical blocker, an availability one.** Flag not recovered.
+
+## Files
+
+- [beer_patched](/ctf/ssl-ctf/beer/beer_patched)
+- [exp_remote.py](/ctf/ssl-ctf/beer/exp_remote.py)
+- [lib.py](/ctf/ssl-ctf/beer/lib.py)
