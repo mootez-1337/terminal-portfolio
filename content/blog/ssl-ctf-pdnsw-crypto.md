@@ -49,6 +49,8 @@ msg = m.to_bytes((m.bit_length()+7)//8,"big")
 print(msg[:msg.index(b'}')+1].decode())
 ```
 
+![Terminal: the polynomial-GCD solver returns a linear gcd and recovers SSL_CTF{tw0_b4ckups_1_p0ly_gcd_0_s3cr3ts_l3ft}.](/ctf/ssl-ctf/pdnsw_crypto/solve.png)
+
 ## Flag
 
 ```

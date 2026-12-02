@@ -50,6 +50,8 @@ The recovered PNG's `Comment` field is the flag.
 
 ![The decrypted stream 9: a 96×96 colour-gradient PNG that carries the flag in its tEXt "Comment" chunk.](/ctf/ssl-ctf/baby-forensics/9_capture.png)
 
+![Terminal: reassembling the XOR/CRC streams and reading the PNG tEXt comment yields SSL_CTF{str34mr34ss3mbly}.](/ctf/ssl-ctf/baby-forensics/solve.png)
+
 ## Flag
 
 ```

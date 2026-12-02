@@ -36,6 +36,8 @@ ct = open("flag.enc", "rb").read()
 print(PKCS1_OAEP.new(key, hashAlgo=SHA256).decrypt(ct).decode())
 ```
 
+![Terminal: the solver rebuilds the key from the factordb primes and OAEP-decrypts to SSL_CTF{kn0wnf4ct0r5}.](/ctf/ssl-ctf/baby-crypto/solve.png)
+
 ## Flag
 
 ```
