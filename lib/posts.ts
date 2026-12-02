@@ -94,10 +94,28 @@ export function getAdjacentPosts(slug: string): { newer: PostMeta | null; older:
   }
 }
 
+/**
+ * Canonical CTF challenge categories, in display order. Posts keep all their
+ * tags; only these category tags are offered as write-up filter chips.
+ */
+const CATEGORY_TAGS = [
+  "pwn",
+  "reverse",
+  "crypto",
+  "web",
+  "forensics",
+  "misc",
+  "osint",
+  "hardware",
+  "blockchain",
+  "ai",
+] as const
+
+/** Filter chips for the write-up list: only the challenge-type categories that actually appear. */
 export function getAllTags(): string[] {
-  const tags = new Set<string>()
+  const present = new Set<string>()
   for (const post of getSortedPostsData()) {
-    for (const tag of post.tags) tags.add(tag)
+    for (const tag of post.tags) present.add(tag)
   }
-  return [...tags].sort()
+  return CATEGORY_TAGS.filter((tag) => present.has(tag))
 }

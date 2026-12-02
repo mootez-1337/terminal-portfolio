@@ -46,7 +46,9 @@ for i in range(20):
 print(bytes(flag).decode())
 ```
 
-Running the binary with the recovered string prints `access granted`.
+Running the binary with the recovered string prints `access granted`:
+
+![Terminal: the solver prints SSL_CTF{p3rmut3dx0r}, and piping it into ./baby-rev prints "access granted".](/ctf/ssl-ctf/baby-rev/solve.png)
 
 ## Flag
 
